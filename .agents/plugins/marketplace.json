@@ -1,0 +1,20 @@
+{
+  "name": "sales-master",
+  "interface": {
+    "displayName": "Sales Master"
+  },
+  "plugins": [
+    {
+      "name": "okk-call-review",
+      "source": {
+        "source": "local",
+        "path": "./plugins/okk-call-review"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

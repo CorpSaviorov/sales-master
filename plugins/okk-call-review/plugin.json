@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "description": "Review sales calls, negotiations, and client emails. Get scores backed by quotes, identify turning points, and see what to say next.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Business & Operations",
+        "defaultPrompt": [
+          "Review this sales call transcript. Score it and show the moments that made a difference.",
+          "Score this email out of 10 and show me the edits that would make the biggest difference.",
+          "Draft a client email using my offer, context, and intended next step."
+        ],
+        "displayName": "Sales Master",
+        "longDescription": "Review sales calls, meetings, and written negotiations using a complete text transcript or the original conversation. Score the exchange against nine criteria, identify effective moves and missed signals, and get specific alternative responses and up to three priorities. For client email, get an overall score out of 10 and six criterion scores, or draft a message from the audience, offer, and intended next step. For audio or video, provide a readable transcript with speaker labels and timestamps where available.",
+        "shortDescription": "Sales and email coaching",
+        "logo": "./assets/okk-icon.png",
+        "composerIcon": "./assets/okk-icon.png"
+      }
+    }
+  },
+  "keywords": [
+    "ОКК",
+    "продажи",
+    "переговоры",
+    "оценка звонков",
+    "зоны роста",
+    "продающие письма",
+    "письма клиентам"
+  ],
+  "name": "okk-call-review",
+  "version": "1.2.4"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "sales-master",
+  "owner": {
+    "name": "Sales Master"
+  },
+  "description": "Разбор звонков, переговоров и писем по методике ОКК.",
+  "plugins": [
+    {
+      "name": "okk-call-review",
+      "source": "./plugins/okk-call-review",
+      "description": "Разбор звонков, переговоров и писем по методике ОКК."
+    }
+  ]
+}
